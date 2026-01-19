@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+background_remover_imagen.egg-info/PKG-INFO
+background_remover_imagen.egg-info/SOURCES.txt
+background_remover_imagen.egg-info/dependency_links.txt
+background_remover_imagen.egg-info/requires.txt
+background_remover_imagen.egg-info/top_level.txt

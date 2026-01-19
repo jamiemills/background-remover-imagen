@@ -1,0 +1,12 @@
+[project]
+name = "background-remover-imagen"
+version = "0.1.0"
+description = "Background removal tool using rembg"
+readme = "README.md"
+requires-python = ">=3.9,<3.10"
+dependencies = [
+    "rembg>=2.0.50",
+    "onnxruntime>=1.14.0",
+    "Pillow>=10.0.0",
+    "python-dotenv>=1.0.0",
+]
